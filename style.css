@@ -1,0 +1,12 @@
+.pricing-card {
+    min-height: 500px;   /* Required instead of <br> */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
